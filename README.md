@@ -1,4 +1,4 @@
-## Olá, eu sou o Vitor 👋
+## Olá, eu sou o Vitor
 
 Engenheiro de Dados em São Paulo. Trabalho numa plataforma de inteligência de preços para o varejo que
 processa **~340 milhões de registros por dia**: integro ERPs de clientes em pipelines ETL e reduzo custo e
