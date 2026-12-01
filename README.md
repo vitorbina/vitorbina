@@ -1,22 +1,22 @@
 ## Olá, eu sou o Vitor
 
 Engenheiro de Dados em São Paulo. Trabalho numa plataforma de inteligência de preços para o varejo que
-processa **~340 milhões de registros por dia**: integro ERPs de clientes em pipelines ETL e reduzo custo e
+processa **mais de 300 milhões de registros por dia**: integro ERPs de clientes em pipelines ETL e reduzo custo e
 tempo de processamento (FinOps) em Spark sobre Kubernetes.
 
 **O que eu faço no dia a dia**
 
 - Pipelines em **Apache Spark (PySpark)** e **Delta Lake** sobre Kubernetes, orquestrados no **Apache Airflow**
-- Integração de dados de **37 ERPs** de varejo e farma para ~70 clientes
+- Integração de dados de **37 ERPs** de varejo e farma para 70 clientes
 - Otimização de custo e performance: export diário **65% mais rápido**, etapa de estoque **28 a 38x** mais rápida, export histórico **70% mais barato**
 - Cargas no **ClickHouse** com troca de partição e guarda de integridade
 - Toda mudança validada linha a linha contra produção antes do merge
 
 ### Projeto em destaque
 
-**[NYC Taxi Data Pipeline](https://github.com/vitorbina/nyc-taxi)**: data lake ponta a ponta com ~292 milhões
+**[NYC Taxi Data Pipeline](https://github.com/vitorbina/nyc-taxi)**: data lake com 292 milhões
 de corridas por ano. Airflow 3, dbt + DuckDB, MinIO, Hive Metastore, Trino e Superset, com CI/CD no GitHub
-Actions. A migração de Spark para dbt + DuckDB processa um mês novo em 5 min (era ~40) com 4 GB de memória.
+Actions. A migração de Spark para dbt + DuckDB processa um mês novo em 5 min (antes levava 40) com 4 GB de memória.
 
 ### Stack
 
